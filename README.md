@@ -4,12 +4,12 @@
 
 I'm pursuing B.Tech in Computer Engineering at **Vishwakarma Institute of Technology, Pune**.
 
-I enjoy building practical software solutions across backend development, mobile applications, and IoT systems.
+I enjoy building software applications, exploring emerging technologies, and developing solutions to real-world problems.
 
-- 🎓 B.Tech Computer Engineering | VIT Pune
+- 🎓 B.Tech in Computer Engineering
 - 💻 Interested in Software Development and Backend Engineering.
-- 🌱 Currently exploring Django, REST APIs and System Design.
-- 🔭 Building projects involving web development, mobile applications and IoT.
+- 🌱 Currently exploring Backend Development and System Design.
+- 🚀 Focused on building reliable and scalable applications.
 
 ---
 
