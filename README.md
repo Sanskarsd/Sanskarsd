@@ -116,13 +116,7 @@ I enjoy building practical software solutions across backend development, mobile
 ---
 
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sanskarsd&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Sanskarsd&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
----
 
 ## 🤝 Connect With Me
 
